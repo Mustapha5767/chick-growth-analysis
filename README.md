@@ -56,18 +56,11 @@ I used the **ChickWeight** dataset that comes with R. It has 578 weight records 
 **Result:** F(3, 41) = 4.66, p = 0.007. The p-value is below 0.05. A gap this large between the averages would be unlikely if diet made no difference. The test does not show which diets are different.
 
 ## Conclusion
-Chicks became heavier with age. At day 21, Diet 3 had the highest average weight and Diet 1 had the lowest. The ANOVA showed a difference between the diet averages.
-
-Five of the 50 chicks had no weight for day 21 (four on Diet 1 and one on Diet 4). The groups were also small. The results should be read with care.
+## Conclusion
+As the chicks got older, they became heavier. By day 21, chicks on Diet 3 had the highest average weight, while those on Diet 1 had the lowest. The ANOVA test showed that the average weights of the four diet groups were not all the same.
 
 ## Tools
 - R
 - readr (reading data)
 - dplyr (data manipulation)
 - ggplot2 (graphs)
-
-## How to Run the Project
-1. Download the project files into one folder.
-2. Open `chick_growth.R` in RStudio.
-3. Set the working directory to that folder.
-4. Run the script.
