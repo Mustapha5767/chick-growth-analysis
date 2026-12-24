@@ -51,11 +51,15 @@ I used the **ChickWeight** dataset that comes with R. It has 578 weight records 
 ### 4. Statistical Analysis
 **Test:** One-way ANOVA
 
-**Why I chose this test:** It compares the average day 21 weight of the four diets.
+### 4. Statistical Analysis
+**Test:** One-way ANOVA
 
-**Result:** F(3, 41) = 4.66, p = 0.007. The p-value is below 0.05. A gap this large between the averages would be unlikely if diet made no difference. The test does not show which diets are different.
+**Why I chose this test:** I wanted to know if the differences in average weight between the four diets at day 21 could be due to chance.
 
-## Conclusion
+**Result:** F(3, 41) = 4.66, p = 0.007
+
+**What it means:** The p-value is below 0.05, so there is evidence that the average weights of the four diet groups are not all the same. However, the test does not show which diets differ from each other.
+
 ## Conclusion
 As the chicks got older, they became heavier. By day 21, chicks on Diet 3 had the highest average weight, while those on Diet 1 had the lowest. The ANOVA test showed that the average weights of the four diet groups were not all the same.
 
