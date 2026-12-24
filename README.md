@@ -51,9 +51,6 @@ I used the **ChickWeight** dataset that comes with R. It has 578 weight records 
 ### 4. Statistical Analysis
 **Test:** One-way ANOVA
 
-### 4. Statistical Analysis
-**Test:** One-way ANOVA
-
 **Why I chose this test:** I wanted to know if the differences in average weight between the four diets at day 21 could be due to chance.
 
 **Result:** F(3, 41) = 4.66, p = 0.007
